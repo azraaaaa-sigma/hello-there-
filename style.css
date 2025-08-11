@@ -1,0 +1,19 @@
+button {
+    color:rgb(139, 108, 68);
+    border-radius: 16px;
+    background-color:rgb(235, 206, 168);
+    padding: 15px;
+    border: none;
+    font-family:'fantasy';
+    margin-bottom: auto;
+
+}
+body {
+    color: rgb(139, 108, 68);
+    background-color: antiquewhite;
+    text-align:center;
+
+}
+
+header {
+}
